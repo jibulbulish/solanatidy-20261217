@@ -17,6 +17,8 @@
 //     of the peak value since entry once the position is in profit.
 //  5. Guardrail: the probe plus one rotation clears the 8-trade floor;
 //     a small SOL round-trip at bar 40 covers a tape where it did not.
+// Volatility adjustment is the change from the Dec-16 build: raw
+// momentum kept buying the wildest name right before it mean-reverted.
 
 import { BPS, runBars, type BarsState, type OrderInput } from './vendor/makefun-bars.ts';
 
